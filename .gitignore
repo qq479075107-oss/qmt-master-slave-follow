@@ -1,0 +1,13 @@
+config.json
+*.local.json
+.env
+logs/
+*.log
+state.json
+seq.txt
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
