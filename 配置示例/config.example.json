@@ -1,0 +1,49 @@
+{
+  "_comment": "复制为 config.json 后填入真实值。config.json 已在 .gitignore 中，不会被提交。",
+
+  "relay": {
+    "public_ip": "YOUR_RELAY_PUBLIC_IP",
+    "listen_host": "0.0.0.0",
+    "listen_port": 6688,
+    "relay_token": "YOUR_RELAY_TOKEN",
+    "signal_ttl_sec": 60,
+    "max_signals_per_tag": 2000
+  },
+
+  "master": {
+    "account_id": "YOUR_MASTER_ACCOUNT_ID",
+    "signal_tag": "groupA",
+    "poll_interval_ms": 100
+  },
+
+  "slave": {
+    "account_id": "YOUR_SLAVE_ACCOUNT_ID",
+    "signal_tag": "groupA",
+    "follow_ratio": 1.0,
+    "follow_weight_mult": 1.0,
+    "poll_interval_ms": 100,
+    "pull_interval_ms": 50,
+    "min_buy_amount": 1000,
+
+    "layered_buy": true,
+    "limit_wait_sec": 1,
+    "cancel_settle_sec": 0.6,
+    "ioc_settle_sec": 1,
+    "cooldown_sec": 3,
+    "max_rounds": 2,
+    "rebuy_deadline_sec": 30,
+    "ioc_protect_pct": 0.02,
+
+    "dup_check_broker": true,
+    "dead_order_status": [57]
+  },
+
+  "alert": {
+    "wecom_webhook": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR-WECOM-WEBHOOK-KEY",
+    "account_label": "slave-01",
+    "check_hhmm": "09:15",
+    "recheck_min": 10,
+    "push_on_ok": true,
+    "skip_weekend": true
+  }
+}
